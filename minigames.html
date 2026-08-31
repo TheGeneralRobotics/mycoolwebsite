@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>Shanal's Epic Minigames</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@600&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="playground.css">
+</head>
+<body class="minigames-body">
+
+    <!-- ==================== HEADER ==================== -->
+<h1 class="title-sub">
+    Minigames
+</h1>
+<a href = "playground.html" id="playgroundLink" class = "LocalLink" target = "_blank">
+   Back to Playground
+   </a>
+<br><br>
+<hr class = "section-divider">
+
+    <!-- ==================== NUMBER COUNTER ==================== -->
+
+    <section class="project-section">
+
+        <h2 class="section-title counter-color">
+            Number Counter (very cool!)
+        </h2>
+
+        <div id="countLabel" class="countdisplay-number">
+            0
+        </div>
+
+        <div class="btn-container">
+
+            <button id="decreaseBtn" class="btn btn-counter">
+                decrease
+            </button>
+
+            <button id="resetBtn" class="btn btn-counter">
+                reset
+            </button>
+
+            <button id="increaseBtn" class="btn btn-counter">
+                increase
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <hr class="section-divider">
+
+
+    <!-- ==================== DICE ROLLER ==================== -->
+
+    <section class="project-section">
+
+        <h2 class="section-title generator-color">
+            Dice Roller (very cool!)
+        </h2>
+
+        <div id="rollLabel" class="rolldisplay-number">
+            ?
+        </div>
+
+        <div class="btn-container">
+
+            <button id="rollButton" class="btn btn-generator">
+                roll
+            </button>
+
+            <button id="resetRollButton" class="btn btn-generator">
+                reset
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <script src="playground.js"></script>
+</body>
+</html>
